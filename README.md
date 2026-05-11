@@ -16,9 +16,9 @@ pipelines that turn messy real-world sources into something people can reason
 with. Right now, most of my work sits at the intersection of Python, SQL,
 Snowflake, dbt, machine learning, and interactive dashboards.
 
-## Command Center
+## Data Center
 
-| Project | What it proves |
+| Project | Purpose |
 |---|---|
 | [**CS2 Analytics**](https://github.com/namvinhkhang/cs2-analytics) | End-to-end data product for Counter-Strike 2 esports: API ingestion, S3/Parquet raw storage, Snowflake warehouse modeling, dbt marts, ML upset prediction, Streamlit dashboards, Airflow scheduling, and GitHub Actions refresh workflows. |
 | **Hidden Gem Scout** | SQL-first player discovery system that flags tier 2/3/4 players performing above their ranking tier using benchmark thresholds and recent-form trends. |
