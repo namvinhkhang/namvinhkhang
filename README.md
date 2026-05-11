@@ -72,7 +72,7 @@ Snowflake, dbt, machine learning, and interactive dashboards.
 ## Connect
 
 - Email: [vinhkhangtdn@gmail.com](mailto:vinhkhangtdn@gmail.com)
-- LinkedIn: coming soon
+- LinkedIn: [Khang Nguyen](https://www.linkedin.com/in/khang-nguyen-vinh/)
 - Portfolio: coming soon
 
 Thanks for stopping by. I like projects where the data pipeline, model, and UI
